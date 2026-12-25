@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>توريد وتركيب الرخام | مسطحات للمقاولات</title>
 <meta name="description" content="اختر نوع الرخام والمقاسات واطلب عرض سعر لتوريد الرخام أو توريده وتركيبه في الرياض من شركة مسطحات للمقاولات.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet">
@@ -78,7 +78,7 @@ aside{position:static;max-height:none}
 </head>
 <body>
 <header><div class="wrap bar">
-<a href="index.html"><img src="assets/logo-black.svg" alt="مسطحات للمقاولات"></a>
+<a href="index.html"><img src="logo-black.svg" alt="مسطحات للمقاولات"></a>
 <a class="back" href="index.html">← العودة للموقع</a>
 </div></header>
 
@@ -117,7 +117,7 @@ aside{position:static;max-height:none}
 </div>
 <a class="btn fab" href="#cart" id="fab">طلبك (0)</a>
 
-<script src="assets/config.js"></script>
+<script src="config.js"></script>
 <script>
 const ENDPOINT = (window.MCCO && window.MCCO.ENDPOINT) || '';
 const WA = (window.MCCO && window.MCCO.WA) || '966556404243';
@@ -146,7 +146,7 @@ function renderGrid(){
   CATALOG.filter(m => (group==='الكل'||m.group===group) && (!q || m.ar.includes(q) || m.en.toLowerCase().includes(q.toLowerCase()))).forEach(m => {
     const n = cart.filter(c => c.id===m.id).length;
     grid.append(el('article',{class:'card'+(n?' added':'')},
-      el('img',{src:'assets/marble/'+m.id+'.jpg',alt:'رخام '+m.ar,loading:'lazy',width:'420',height:'420'}),
+      el('img',{src:''+m.id+'.jpg',alt:'رخام '+m.ar,loading:'lazy',width:'420',height:'420'}),
       el('div',{class:'body'},
         el('h3',{text:m.ar}), el('div',{class:'en',text:m.en}),
         el('div',{class:'orig'}, ...m.origins.map(o => el('span',{text:o}))),
