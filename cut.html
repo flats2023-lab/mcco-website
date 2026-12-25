@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>خدمة قص السيراميك والبورسلان والرخام | مسطحات للمقاولات</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#161616;--paper:#FAFAF7;--olive:#5B6B45;--olive-d:#4A5838;--olive-l:#E8EADF;--sage:#B9C4A4;--line:#D9D8D0;--muted:#4A4A45}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:16px;line-height:1.7}
+h1,h2,h3{margin:0;line-height:1.35}
+h1,h2{font-family:'Noto Kufi Arabic','IBM Plex Sans Arabic',sans-serif;font-weight:700}
+p{margin:0}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(250,250,247,.96);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.bar img{height:28px;width:auto}
+.bar a.back{color:var(--muted);text-decoration:none;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;background:var(--olive);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--olive-d)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.intro{background:var(--ink);color:var(--paper);padding:56px 0 48px}
+.intro h1{font-size:clamp(28px,4.5vw,44px)}
+.intro p{color:#D6D9CC;max-width:720px;margin-top:12px;font-size:17px}
+.steps{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px;font-size:15px;color:var(--sage)}
+.steps b{color:var(--paper);font-weight:600}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:32px;padding:36px 0 80px;align-items:start}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{min-height:40px;padding:0 16px;border:1px solid var(--line);background:none;font-family:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.search{min-height:40px;padding:0 12px;border:1px solid var(--line);font-family:inherit;font-size:15px;background:#fff;flex:1;min-width:160px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.card img{aspect-ratio:1;object-fit:cover;width:100%;height:auto}
+[hidden]{display:none!important}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:17px}
+.card .en{font-size:13px;color:var(--muted);direction:ltr;text-align:right}
+.orig{display:flex;gap:6px;flex-wrap:wrap}
+.orig span{font-size:12.5px;background:var(--olive-l);padding:1px 8px}
+.card .btn{margin-top:auto;min-height:40px;font-size:14px}
+.card.added{border-color:var(--olive);box-shadow:inset 0 0 0 1px var(--olive)}
+.disclaimer{font-size:13.5px;color:var(--muted);margin-top:18px}
+aside{position:sticky;top:84px;background:#fff;border:1px solid var(--line);padding:20px;max-height:calc(100vh - 100px);overflow:auto}
+aside h2{font-size:20px}
+.empty{color:var(--muted);font-size:15px;margin:12px 0}
+.item{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}
+.item .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.item .top strong{font-size:16px}
+.rm{background:none;border:0;color:#8a2b2b;cursor:pointer;font-family:inherit;font-size:14px;min-height:36px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+select,input,textarea{font-family:inherit;font-size:15px;min-height:40px;padding:6px 8px;border:1px solid var(--line);background:#fff;color:var(--ink);width:100%}
+textarea{min-height:70px;resize:vertical}
+fieldset{border:0;padding:0;margin:14px 0 0}
+legend{font-size:14px;font-weight:600;margin-bottom:6px}
+.radio{display:flex;gap:16px;flex-wrap:wrap}
+.radio label{flex-direction:row;align-items:center;gap:6px;font-size:15px;color:var(--ink)}
+.radio input{width:auto;min-height:auto}
+.send{width:100%;margin-top:16px}
+.ok{background:var(--olive-l);padding:14px;margin-top:12px;font-size:15px}
+.err{color:#8a2b2b;font-size:14px;margin-top:8px}
+.fab{display:none}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card h3{font-size:15px}.card .body{padding:10px}}
+@media (max-width:960px){
+.layout{grid-template-columns:1fr}
+aside{position:static;max-height:none}
+.fab{display:inline-flex;position:fixed;bottom:16px;inset-inline:16px;z-index:20;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+}
+</style>
+<style>
+.cutwrap{max-width:760px;margin:0 auto;padding:32px 24px 80px}
+.box{background:#fff;border:1px solid var(--line);padding:22px;margin-top:18px}
+.box h2{font-size:19px;margin-bottom:10px}
+.line{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:8px}
+.row3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}
+.gate{max-width:560px;margin:80px auto;padding:32px 24px;text-align:center}
+.gate h1{font-size:26px;margin-bottom:12px}
+.gate p{color:var(--muted)}
+.gate .btn{margin-top:22px}
+.addline{background:none;border:1px dashed var(--olive);color:var(--olive-d);min-height:42px;width:100%;font-family:inherit;font-size:15px;cursor:pointer;margin-top:8px}
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-top:8px;font-size:15px}
+.services div{background:var(--olive-l);padding:10px 12px}
+@media (max-width:560px){.row3{grid-template-columns:1fr 1fr}.row3 label:first-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a href="index.html"><img src="assets/logo-black.svg" alt="مسطحات للمقاولات"></a>
+<a class="back" href="marble.html">تبي رخاماً؟ ←</a>
+</div></header>
+
+<div id="checking" class="gate"><p>جاري التحقق من الرابط…</p></div>
+
+<div id="gate" class="gate" hidden>
+<h1>هذه الصفحة خاصة بشركائنا</h1>
+<p>خدمة القص متاحة عن طريق الباركود اللي يعطيك إياه مسوّق مسطحات. امسح الباركود مرة ثانية، أو تواصل معنا مباشرة.</p>
+<a class="btn" href="index.html">زيارة موقع مسطحات</a>
+</div>
+
+<div id="page" hidden>
+<section class="intro"><div class="wrap">
+<h1>قص السيراميك والبورسلان والرخام</h1>
+<p>قص بمقاسات دقيقة وتشطيب نظيف للحواف، بإشراف هندسي. اكتب طلبك ونرسل لك عرض سعر خلال يوم عمل.</p>
+</div></section>
+<div class="cutwrap">
+<div class="box"><h2>خدماتنا</h2>
+<div class="services"><div>قص مقاسات خاصة</div><div>قص زاوية 45° (ميتر)</div><div>تشطيب وتلميع الحواف</div><div>فتحات المغاسل والحنفيات والمصارف</div><div>قص الدرج والعتبات</div><div>موزاييك وتصاميم خاصة</div></div>
+</div>
+<form id="f" novalidate>
+<div class="box"><h2>المادة</h2>
+<div class="radio"><label><input type="radio" name="material" value="سيراميك"> سيراميك</label><label><input type="radio" name="material" value="بورسلان" checked> بورسلان</label><label><input type="radio" name="material" value="رخام"> رخام</label></div>
+<fieldset><legend>المادة نفسها</legend>
+<div class="radio"><label><input type="radio" name="source" value="المادة عند العميل" checked> المادة عندي</label><label><input type="radio" name="source" value="يحتاج توريد المادة"> أبيها منكم</label></div></fieldset>
+<fieldset><legend>الاستلام</legend>
+<div class="radio"><label><input type="radio" name="pickup" value="العميل يوصل المادة" checked> أوصلها لكم</label><label><input type="radio" name="pickup" value="استلام من موقع العميل"> استلموها من موقعي</label></div></fieldset>
+</div>
+<div class="box"><h2>المطلوب</h2>
+<div id="lines"></div>
+<button class="addline" type="button" id="add">+ أضف بنداً آخر</button>
+</div>
+<div class="box"><h2>بياناتك</h2>
+<div style="display:grid;gap:8px">
+<label>الاسم<input name="name" autocomplete="name" required></label>
+<label>رقم الجوال<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" required dir="ltr"></label>
+<label>المدينة والحي<input name="city" placeholder="الرياض، حي ..."></label>
+<label>ملاحظات<textarea name="notes" placeholder="أي تفاصيل تساعدنا في التسعير، مثل نوع البلاط ومقاسه الأصلي"></textarea></label>
+</div>
+<button class="btn send" type="submit" id="send">أرسل طلب عرض السعر</button>
+<div id="msg" aria-live="polite"></div>
+</div>
+</form>
+</div>
+</div>
+
+<script src="assets/config.js"></script>
+<script>
+const ENDPOINT = (window.MCCO && window.MCCO.ENDPOINT) || '';
+const WA = (window.MCCO && window.MCCO.WA) || '966556404243';
+const SERVICES = ['قص مقاسات خاصة','قص زاوية 45° (ميتر)','تشطيب وتلميع الحواف','فتحات مغاسل وحنفيات ومصارف','قص درج وعتبات','موزاييك وتصاميم خاصة','أخرى'];
+const UNITS = ['متر طولي','متر مربع','قطعة'];
+const clean = v => String(v || '').toUpperCase().replace(/[^A-Z0-9_-]/g,'').slice(0,20);
+const urlRef = clean(new URLSearchParams(location.search).get('ref'));
+let ref = urlRef;
+try { if (!ref) ref = clean(localStorage.getItem('mcco_ref')); } catch (_) {}
+const show = id => ['checking','gate','page'].forEach(x => document.getElementById(x).hidden = x !== id);
+
+async function gate(){
+  if (!ref) return show('gate');
+  if (!ENDPOINT) { remember(); return show('page'); }
+  try {
+    const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 8000);
+    const r = await fetch(ENDPOINT + '?ref=' + encodeURIComponent(ref), {signal: ctl.signal}); clearTimeout(t);
+    const j = await r.json();
+    if (j && j.ok) { remember(); return show('page'); }
+    try { localStorage.removeItem('mcco_ref'); } catch (_) {}
+    show('gate');
+  } catch (_) { remember(); show('page'); }
+}
+function remember(){ try { localStorage.setItem('mcco_ref', ref); } catch (_) {} }
+
+const el = (t, a = {}, ...kids) => { const n = document.createElement(t); for (const [k, v] of Object.entries(a)) { if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v); } kids.forEach(c => c && n.append(c)); return n; };
+const select = (opts) => { const s = el('select',{}); opts.forEach(o => s.append(el('option',{value:o,text:o}))); return s; };
+function addLine(){
+  const box = document.getElementById('lines');
+  const line = el('div',{class:'line'},
+    el('div',{class:'row3'},
+      el('label',{},'الخدمة', select(SERVICES)),
+      el('label',{},'الكمية', el('input',{type:'number',min:'1',step:'any',inputmode:'decimal',placeholder:'مثلاً 20'})),
+      el('label',{},'الوحدة', select(UNITS))),
+    el('label',{},'المقاسات أو الوصف', el('input',{placeholder:'مثلاً قص بلاط 120×60 إلى 60×30، أو فتحة مغسلة 50×40'})),
+    el('button',{class:'rm',type:'button',text:'حذف البند',onclick:()=>{ if (box.children.length > 1) line.remove(); }}));
+  box.append(line);
+}
+document.getElementById('add').addEventListener('click', addLine);
+addLine();
+
+document.getElementById('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = e.target, msg = document.getElementById('msg'); msg.replaceChildren();
+  const name = f.name.value.trim(), phone = f.phone.value.replace(/\s/g,'');
+  if (!name || !/^(05\d{8}|\+?9665\d{8})$/.test(phone)) { msg.append(el('p',{class:'err',text:'اكتب اسمك ورقم جوال صحيح يبدأ بـ 05.'})); return; }
+  const items = [...document.querySelectorAll('#lines .line')].map(l => { const s = l.querySelectorAll('select'), i = l.querySelectorAll('input'); return {material:f.material.value, service:s[0].value, qty:i[0].value, unit:s[1].value, details:i[1].value.trim()}; });
+  if (items.some(it => !it.qty)) { msg.append(el('p',{class:'err',text:'حدّد الكمية لكل بند.'})); return; }
+  const id = 'C' + Date.now().toString(36).toUpperCase();
+  const services = [...new Set(items.map(it => it.service))].join('، ');
+  const data = {id, type:'قص', service:services, name, phone, city:f.city.value.trim(), notes:[f.source.value, f.pickup.value, f.notes.value.trim()].filter(Boolean).join(' | '), ref, items};
+  const btn = document.getElementById('send'); btn.disabled = true;
+  if (ENDPOINT) {
+    try { await fetch(ENDPOINT, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body:JSON.stringify(data)});
+      msg.append(el('div',{class:'ok',text:'وصلنا طلبك برقم '+id+'. بنتواصل معك على '+phone+' خلال يوم عمل.'}));
+      f.reset(); document.getElementById('lines').replaceChildren(); addLine(); btn.disabled = false; return;
+    } catch (_) { /* falls through to WhatsApp */ }
+  }
+  const lines = ['طلب عرض سعر قص رقم '+id, 'المادة: '+f.material.value, 'الاسم: '+name, 'الجوال: '+phone];
+  if (data.city) lines.push('الموقع: '+data.city);
+  items.forEach((it,i) => lines.push((i+1)+'. '+it.service+' | '+it.qty+' '+it.unit+(it.details?' | '+it.details:'')));
+  lines.push(data.notes); lines.push('رمز المسوّق: '+ref);
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+  msg.append(el('div',{class:'ok',text:'فتحنا لك واتساب والطلب جاهز فيه. اضغط إرسال هناك.'}));
+  btn.disabled = false;
+});
+gate();
+</script>
+</body>
+</html>

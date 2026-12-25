@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقع شركة مسطحات للمقاولات</title>
+<meta name="claude:search" content="Bilingual Arabic and English one-page website for Masattahat Contracting, a Riyadh construction company. Visitors read about its services, method, projects and licences and contact it on WhatsApp. Black, warm white and olive green design with real project photos. Company website, contractor landing page.">
+<meta name="description" content="شركة مسطحات للمقاولات في الرياض: إنشاء وترميم وتشطيب وأنظمة كهروميكانيكية بقيادة هندسية. Engineering-led construction, renovation and fit-out in Riyadh.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#161616;--paper:#FAFAF7;--olive:#5B6B45;--olive-d:#4A5838;--olive-l:#E8EADF;--sage:#B9C4A4;--line:#D9D8D0;--muted:#4A4A45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;font-size:17px;line-height:1.75}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+html[lang=en] body{line-height:1.65}
+h1,h2,h3{margin:0;line-height:1.35}
+h1,h2{font-family:'Noto Kufi Arabic','IBM Plex Sans Arabic',sans-serif;font-weight:700}
+html[lang=en] h1,html[lang=en] h2{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{color:var(--olive);font-weight:600;font-size:15px;margin-bottom:10px;display:block}
+.dark .eyebrow{color:var(--sage)}
+section{padding:96px 0}
+.dark{background:var(--ink);color:var(--paper)}
+.sec-title{font-size:clamp(28px,4vw,40px);max-width:760px}
+.sec-lead{color:var(--muted);max-width:720px;margin-top:14px;font-size:18px}
+.dark .sec-lead{color:#C9CEBC}
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(250,250,247,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.bar img{height:28px;width:auto}
+nav{display:flex;gap:24px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;background:var(--olive);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--olive-d)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
+.dark .btn.ghost{color:var(--paper);border-color:var(--paper)}
+.lang{min-height:44px;min-width:44px;padding:0 12px;background:none;border:1px solid var(--line);font-family:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+/* hero */
+.hero{padding:0;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:620px}
+.hero-text{padding:88px 6vw 72px;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.hero-text .bar-o{width:64px;height:6px;background:var(--olive)}
+.hero h1{font-size:clamp(34px,5vw,58px)}
+.hero .tag{font-size:20px;color:#D6D9CC}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.hero-img{position:relative;min-height:320px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.3)}
+.hero-img::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:12px;background:var(--olive);z-index:1}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:36px}
+.about p+p{margin-top:16px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fact{background:var(--olive-l);padding:22px}
+.fact.ink{background:var(--ink);color:var(--paper)}
+.fact b{display:block;font-family:'Noto Kufi Arabic',sans-serif;font-size:32px;color:var(--olive);line-height:1.4}
+.fact.ink b{color:var(--sage)}
+.fact span{font-size:15px}
+.fact b span{font-size:inherit}
+/* cards */
+.grid{display:grid;gap:16px;margin-top:40px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sub{list-style:none;padding:12px 0 0;margin:4px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;font-size:14.5px;color:var(--muted)}
+.photos.feat img:first-child{grid-column:span 2;aspect-ratio:16/8}
+.project+.project{margin-top:72px}
+.card{background:var(--olive-l);padding:26px;display:flex;flex-direction:column;gap:10px}
+.card.ink{background:var(--ink);color:var(--paper)}
+.card.line{background:none;border:2px solid var(--olive)}
+.card.out{background:none;border:1px solid var(--line)}
+.card h3{font-size:20px}
+.card p{font-size:15.5px;color:var(--muted)}
+.card.ink p{color:#C9CEBC}
+.dark .card{background:#232321}
+.dark .card p{color:#C9CEBC}
+.word{font-family:'Noto Kufi Arabic',sans-serif;font-size:30px;font-weight:700;color:var(--olive-d)}
+.card.ink .word,.dark .word{color:var(--sage)}
+html[lang=en] .word{font-family:'IBM Plex Sans Arabic',sans-serif}
+.num{width:52px;height:52px;background:var(--olive);color:var(--paper);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+.icon{width:36px;height:36px;stroke:var(--olive);fill:none;stroke-width:1.6}
+/* project */
+.project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;margin-top:40px;align-items:start}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.scope{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:10px}
+.scope li{display:flex;gap:12px;align-items:flex-start}
+.scope li::before{content:"";width:8px;height:8px;background:var(--olive);margin-top:10px;flex-shrink:0}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+.ribbon{margin-top:16px;border:1px solid var(--line);padding:16px 20px;font-size:15px}
+/* team */
+.team{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;margin-top:40px}
+.team .grid{margin-top:20px}
+/* licences */
+.lic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:36px}
+.lic .row{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:10px 0;font-size:15.5px}
+.lic .row span:first-child{color:var(--muted)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+/* contact */
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px;border-top:1px solid #3A3A36;padding-top:28px}
+.contact small{display:block;color:var(--sage);font-size:14px}
+.contact a,.contact strong{font-size:20px;font-weight:600;text-decoration:none}
+footer{background:var(--ink);color:#A9AE9C;font-size:14px;border-top:1px solid #2C2C2A;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wa{position:fixed;bottom:20px;inset-inline-start:20px;z-index:20;width:56px;height:56px;border-radius:50%;background:var(--olive);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.wa svg{width:28px;height:28px;fill:var(--paper)}
+@media (max-width:960px){
+nav{display:none}
+.hero,.about,.project,.team{grid-template-columns:1fr}
+.hero-img{min-height:300px}
+.g4,.g5{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3,.g2,.lic,.contact{grid-template-columns:1fr}
+section{padding:64px 0}
+}
+@media (max-width:560px){.g4,.g5,.facts{grid-template-columns:1fr}.actions .btn{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap bar">
+<a href="#top" aria-label="مسطحات، الصفحة الرئيسية"><img src="assets/logo-black.svg" alt="شعار مسطحات" width="150" height="28"></a>
+<nav aria-label="القائمة">
+<a href="#about"><span class="ar">من نحن</span><span class="en">About</span></a>
+<a href="#method"><span class="ar">طريقة عملنا</span><span class="en">How we work</span></a>
+<a href="#services"><span class="ar">خدماتنا</span><span class="en">Services</span></a>
+<a href="#projects"><span class="ar">أعمالنا</span><span class="en">Projects</span></a>
+<a href="marble.html"><span class="ar">الرخام</span><span class="en">Marble</span></a>
+<a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+</nav>
+<div class="actions">
+<button class="lang" id="lang" type="button" aria-label="Switch language"><span class="ar">EN</span><span class="en">عربي</span></button>
+<a class="btn" href="https://wa.me/966556404243" target="_blank" rel="noopener"><span class="ar">اطلب عرض سعر</span><span class="en">Request a quote</span></a>
+</div>
+</div>
+</header>
+
+<main id="top">
+<section class="hero dark">
+<div class="hero-text">
+<div class="bar-o"></div>
+<h1><span class="ar">شريك البناء</span><span class="en">Your building partner</span></h1>
+<p class="tag"><span class="ar">جودة تعيش معك العمر. إنشاء وترميم وتشطيب وأنظمة كهروميكانيكية في الرياض.</span><span class="en">Quality that lasts a lifetime. Construction, renovation, finishing and MEP works in Riyadh.</span></p>
+<div class="cta">
+<a class="btn" href="https://wa.me/966556404243" target="_blank" rel="noopener"><span class="ar">تحدث معنا على واتساب</span><span class="en">Talk to us on WhatsApp</span></a>
+<a class="btn ghost" href="#method"><span class="ar">كيف نعمل</span><span class="en">How we work</span></a>
+</div>
+</div>
+<div class="hero-img"><img src="assets/study-hall.jpg" alt="منطقة دراسة داخلية نفذتها مسطحات في كليات الشرق العربي"></div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">من نحن</span><span class="en">About us</span></span>
+<h2 class="sec-title"><span class="ar">شركة مقاولات بقيادة هندسية</span><span class="en">A contracting company with engineering leadership</span></h2>
+<div class="about">
+<div>
+<p><span class="ar">شركة مسطحات للمقاولات شركة سعودية تأسست عام 2023 في الرياض، وتمتلك قيادة هندسية في الهندسة المدنية والكهروميكانيكية بخبرات تتجاوز عشر سنوات. ننفذ مشاريع الإنشاء والترميم والتشطيب والأنظمة الكهروميكانيكية للأفراد والقطاع التجاري والجهات التعليمية والحكومية.</span><span class="en">Masattahat Contracting is a Saudi company founded in Riyadh in 2023. The company is led by civil and electromechanical engineers with more than ten years of experience. We deliver construction, renovation, finishing and MEP projects for homeowners, businesses, and educational and government entities.</span></p>
+<p><span class="ar">نؤمن أن المالك لا يجب أن يدفع ثمن تجربة المقاول. لذلك يبدأ كل مشروع عندنا بالهندسة قبل التنفيذ: نفهم ونراجع ونسعّر بوضوح، ثم نشرف على كل مرحلة حتى نسلّمك مشروعك كما اتفقنا.</span><span class="en">We believe an owner should never pay for a contractor’s trial and error. That is why every project starts with engineering before execution: we understand, review and price clearly, then supervise every stage until we hand over your project exactly as agreed.</span></p>
+<p><span class="ar">ونمتلك خبرة في البناء بالخرسانة مسبقة الصب (بريكاست) وفي كفاءة الطاقة، فنبني بسرعة وجودة أثبت، ونصمم المبنى بحيث تقل فاتورة تشغيله على مدى عمره.</span><span class="en">We also bring experience in precast concrete construction and in energy efficiency, so we build faster with more consistent quality, and design buildings that cost less to run over their lifetime.</span></p>
+</div>
+<div class="facts">
+<div class="fact ink"><b>2023</b><span class="ar">سنة التأسيس</span><span class="en">Founded</span></div>
+<div class="fact ink"><b class="ltr"><span class="ar">+10</span><span class="en">10+</span></b><span class="ar">سنوات خبرة هندسية</span><span class="en">Years of engineering experience</span></div>
+<div class="fact"><b>4</b><span class="ar">مجالات خدمة</span><span class="en">Service areas</span></div>
+<div class="fact"><b><span class="ar">الرياض</span><span class="en">Riyadh</span></b><span class="ar">المقر الرئيسي</span><span class="en">Headquarters</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="identity" style="padding-top:0">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">هويتنا</span><span class="en">Who we are</span></span>
+<h2 class="sec-title"><span class="ar">الأثر والرؤية والرسالة والقيم</span><span class="en">Impact, vision, mission and values</span></h2>
+<div class="grid g3">
+<div class="card ink"><span class="eyebrow" style="color:var(--sage);margin:0"><span class="ar">أثرنا</span><span class="en">Our impact</span></span><h3 style="font-size:24px"><span class="ar">جودة تعيش معك العمر.</span><span class="en">Quality that lasts a lifetime.</span></h3></div>
+<div class="card"><span class="eyebrow" style="margin:0"><span class="ar">رؤيتنا</span><span class="en">Our vision</span></span><p style="color:var(--ink);font-size:17px"><span class="ar">أن نكون المقاول الرئيسي الذي يُختار لمشاريع المملكة الكبرى، لأن سجله يشهد له.</span><span class="en">To be the main contractor chosen for the Kingdom’s major projects, because our track record speaks for us.</span></p></div>
+<div class="card line"><span class="eyebrow" style="margin:0"><span class="ar">رسالتنا</span><span class="en">Our mission</span></span><p style="color:var(--ink)"><span class="ar">نبني بإتقان المهندس وأمانة الشريك: نخطط قبل أن نبدأ، ونسعّر بوضوح، ونشرف على كل مرحلة، ونفي بالوقت والميزانية.</span><span class="en">We build with an engineer’s precision and a partner’s integrity: we plan before we start, price clearly, supervise every stage, and deliver on time and on budget.</span></p></div>
+</div>
+<div class="grid g3" style="margin-top:16px">
+<div class="card out"><h3><span class="ar">الشفافية</span><span class="en">Transparency</span></h3><p><span class="ar">أسعار مفصلة قبل التوقيع، ونخبرك بأي مشكلة قبل أن تكتشفها.</span><span class="en">Detailed pricing before you sign, and we tell you about any issue before you find it.</span></p></div>
+<div class="card out"><h3><span class="ar">الالتزام بالوقت والميزانية</span><span class="en">Commitment to time and budget</span></h3><p><span class="ar">جدول زمني معتمد، ولا يتغير السعر إلا بطلب موثق منك.</span><span class="en">An approved schedule, and the price changes only through a documented request from you.</span></p></div>
+<div class="card out"><h3><span class="ar">الهندسة قبل التنفيذ</span><span class="en">Engineering before execution</span></h3><p><span class="ar">نراجع المخططات ونحل التعارضات على الورق قبل الموقع.</span><span class="en">We review the drawings and resolve clashes on paper before work starts on site.</span></p></div>
+</div>
+</div>
+</section>
+
+<section class="dark" id="values">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">ما يميزنا</span><span class="en">What sets us apart</span></span>
+<h2 class="sec-title"><span class="ar">ثلاثة قرارات صممنا حولها طريقة عملنا</span><span class="en">Three decisions behind the way we work</span></h2>
+<p class="sec-lead"><span class="ar">أكثر ما يشتكي منه الملاك: تكاليف مخفية، وأخطاء تنفيذ، ومقاول يجرّب على حسابهم.</span><span class="en">What owners complain about most: hidden costs, execution errors, and a contractor who experiments at their expense.</span></p>
+<div class="grid g3">
+<div class="card"><span class="word"><span class="ar">نلغي</span><span class="en">We eliminate</span></span><p><span class="ar">التكاليف المخفية، والمطالبات المالية غير الموثقة، والعمل بدون مخططات معتمدة.</span><span class="en">Hidden costs, undocumented claims, and work without approved drawings.</span></p></div>
+<div class="card"><span class="word"><span class="ar">نقلّل</span><span class="en">We reduce</span></span><p><span class="ar">حاجتك للمتابعة اليومية بنفسك، وملاحظات التسليم، وزمن الرد على استفساراتك.</span><span class="en">Your need to supervise daily, snags at handover, and the time it takes to answer you.</span></p></div>
+<div class="card"><span class="word"><span class="ar">نرفع</span><span class="en">We raise</span></span><p><span class="ar">الإشراف الهندسي في الموقع، والتوثيق بالصور والتقارير، ووضوح العقد والمواصفات، وكفاءة الطاقة في التصميم والتنفيذ.</span><span class="en">On-site engineering supervision, photo and report documentation, clear contracts and specifications, and energy efficiency in design and execution.</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="method">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">طريقة عملنا</span><span class="en">How we work</span></span>
+<h2 class="sec-title"><span class="ar">خمس خطوات ثابتة في كل مشروع</span><span class="en">Five fixed steps on every project</span></h2>
+<div class="grid g5">
+<div class="card out"><div class="num">1</div><h3><span class="ar">الفهم</span><span class="en">Understand</span></h3><p><span class="ar">زيارة الموقع ومراجعة المخططات والمتطلبات معك.</span><span class="en">A site visit and review of drawings and requirements with you.</span></p></div>
+<div class="card out"><div class="num">2</div><h3><span class="ar">الهندسة</span><span class="en">Engineer</span></h3><p><span class="ar">مراجعة هندسية تحل تعارضات الإنشائي والكهروميكانيك قبل التسعير.</span><span class="en">An engineering review that resolves structural and MEP clashes before pricing.</span></p></div>
+<div class="card out"><div class="num">3</div><h3><span class="ar">العرض الشفاف</span><span class="en">Transparent offer</span></h3><p><span class="ar">جدول كميات مفصل، وجدول زمني، ومواد محددة بالاسم.</span><span class="en">A detailed bill of quantities, a schedule, and materials specified by name.</span></p></div>
+<div class="card out"><div class="num">4</div><h3><span class="ar">التنفيذ المُشرف عليه</span><span class="en">Supervised execution</span></h3><p><span class="ar">مهندس مسؤول، ونقاط فحص للجودة، وتقرير أسبوعي مصوّر.</span><span class="en">A responsible engineer, quality hold points, and a weekly photo report.</span></p></div>
+<div class="card out"><div class="num">5</div><h3><span class="ar">التسليم الموثق</span><span class="en">Documented handover</span></h3><p><span class="ar">فحص مشترك معك، وملف تسليم بالمخططات النهائية وضمانات الموردين.</span><span class="en">A joint inspection with you, and a handover file with as-built drawings and supplier warranties.</span></p></div>
+</div>
+</div>
+</section>
+
+<section id="services" style="background:var(--olive-l)">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">خدماتنا</span><span class="en">Our services</span></span>
+<h2 class="sec-title"><span class="ar">من الهيكل حتى التشطيب</span><span class="en">From structure to finishes</span></h2>
+<div class="grid g4">
+<div class="card" style="background:var(--paper)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-5h6v5"/><path d="M8 8h2M14 8h2M8 12h2M14 12h2"/></svg><h3><span class="ar">إنشاء المباني</span><span class="en">Building construction</span></h3><p><span class="ar">فلل ومنازل ومبانٍ تجارية من الهيكل حتى التسليم.</span><span class="en">Villas, homes and commercial buildings, from structure to handover.</span></p><ul class="sub"><li><span class="ar">الهيكل الخرساني</span><span class="en">Concrete structures</span></li><li><span class="ar">البناء بالخرسانة مسبقة الصب</span><span class="en">Precast concrete construction</span></li><li><span class="ar">الأعمال المعمارية</span><span class="en">Architectural works</span></li></ul></div>
+<div class="card" style="background:var(--paper)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><h3><span class="ar">الترميم وإعادة التأهيل</span><span class="en">Renovation and rehabilitation</span></h3><p><span class="ar">إعادة تأهيل كاملة للفلل والشقق، وتعديل الوحدات الجاهزة.</span><span class="en">Full rehabilitation of villas and apartments, and modification of ready-built units.</span></p><ul class="sub"><li><span class="ar">ترميم شامل للفلل والشقق</span><span class="en">Full villa and apartment renovation</span></li><li><span class="ar">تعديل وحدات المجتمعات السكنية</span><span class="en">Modifying residential community units</span></li><li><span class="ar">تجديد الأنظمة والواجهات</span><span class="en">Upgrading systems and façades</span></li></ul></div>
+<div class="card" style="background:var(--paper)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 12l9 4 9-4"/><path d="M3 17l9 4 9-4"/></svg><h3><span class="ar">التشطيب والتجهيز الداخلي</span><span class="en">Finishing and fit-out</span></h3><p><span class="ar">منازل ومقاهٍ ومطاعم ومكاتب ومساحات تعليمية جاهزة للتشغيل.</span><span class="en">Homes, cafés, restaurants, offices and learning spaces, ready to operate.</span></p><ul class="sub"><li><span class="ar">توريد وتركيب الرخام</span><span class="en">Marble supply and installation</span></li><li><span class="ar">قص السيراميك والبورسلان والرخام</span><span class="en">Ceramic, porcelain and marble cutting</span></li><li><span class="ar">التجهيز التجاري والتعليمي</span><span class="en">Commercial and educational fit-out</span></li></ul><a href="marble.html" style="margin-top:auto;color:var(--olive-d);font-weight:600;font-size:15px"><span class="ar">اختر رخامك واطلب عرض سعر</span><span class="en">Choose your marble and request a quote</span></a></div>
+<div class="card" style="background:var(--paper)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg><h3><span class="ar">الأنظمة الكهروميكانيكية</span><span class="en">MEP systems</span></h3><p><span class="ar">أنظمة مصممة لتقليل فاتورة التشغيل، ووفق كود البناء السعودي.</span><span class="en">Systems designed to lower running costs, in line with the Saudi Building Code.</span></p><ul class="sub"><li><span class="ar">الكهرباء والتكييف والتهوية</span><span class="en">Electrical, air conditioning and ventilation</span></li><li><span class="ar">السباكة والعزل</span><span class="en">Plumbing and insulation</span></li><li><span class="ar">حلول كفاءة الطاقة</span><span class="en">Energy-efficiency solutions</span></li></ul></div>
+</div>
+<div class="grid g2" style="margin-top:16px">
+<div class="card ink"><h3><span class="ar">إدارة المشاريع والإشراف الهندسي</span><span class="en">Project management and engineering supervision</span></h3><p><span class="ar">ضبط الوقت والتكلفة والجودة في كل مشروع، وباقة إشراف هندسي لمن يدير العمالة بنفسه.</span><span class="en">Control of time, cost and quality on every project, plus an engineering supervision package for owners who manage their own labour.</span></p></div>
+<div class="card" style="background:var(--olive);color:var(--paper)"><h3><span class="ar">تصميم وتنفيذ من جهة واحدة</span><span class="en">Design and build under one roof</span></h3><p style="color:#E8EADF"><span class="ar">بالتعاون مع شبكة المعماريين والمصممين الداخليين، بأسعار خاصة لعملائنا.</span><span class="en">Through our network of architects and interior designers, at special rates for our clients.</span></p><a class="btn ghost" style="align-self:flex-start;margin-top:auto;color:var(--paper);border-color:var(--paper)" href="https://wa.me/966556404243" target="_blank" rel="noopener"><span class="ar">ابدأ مشروعك</span><span class="en">Start your project</span></a></div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">أعمالنا</span><span class="en">Our work</span></span>
+<h2 class="sec-title"><span class="ar">مشاريع نفذناها</span><span class="en">Projects we have delivered</span></h2>
+<div class="project">
+<div>
+<h3 style="font-size:26px"><span class="ar">كليات الشرق العربي، الرياض</span><span class="en">Arab East Colleges, Riyadh</span></h3>
+<p style="margin-top:10px;color:var(--muted)"><span class="ar">توسعة الكافتيريات ومناطق الدراسة والجلوس للطلاب، بمساحات داخلية بواجهات زجاجية.</span><span class="en">Expansion of the cafeterias and the student study and seating areas, with glass-fronted indoor spaces.</span></p>
+<ul class="scope">
+<li><span class="ar">مناطق دراسة وجلوس داخلية بواجهات زجاجية</span><span class="en">Indoor study and seating areas with glass façades</span></li>
+<li><span class="ar">توسعة الكافتيريات وتجهيزها</span><span class="en">Cafeteria expansion and fit-out</span></li>
+</ul>
+<p class="note"><span class="ar">صور من المشروع</span><span class="en">Project photos</span></p>
+</div>
+<div class="photos">
+<img src="assets/study-hall.jpg" alt="منطقة دراسة داخلية بواجهة زجاجية">
+<img src="assets/seating.jpg" alt="منطقة جلوس للطلاب">
+<img src="assets/shading-2.jpg" alt="مبنى الكلية من الخارج">
+<img src="assets/glass-seating.jpg" alt="منطقة الجلوس الزجاجية">
+</div>
+</div>
+<div class="project">
+<div>
+<h3 style="font-size:26px"><span class="ar">فيلا في مجتمع روشن</span><span class="en">Villa in a ROSHN community</span></h3>
+<p style="margin-top:10px;color:var(--muted)"><span class="ar">ترميم كامل لفيلا داخل أحد مجتمعات روشن السكنية، مع تصميم داخلي متكامل للدور الأرضي.</span><span class="en">Full renovation of a villa in one of ROSHN’s residential communities, with complete interior design for the ground floor.</span></p>
+<ul class="scope">
+<li><span class="ar">ترميم كامل للفيلا</span><span class="en">Full villa renovation</span></li>
+<li><span class="ar">تصميم داخلي للدور الأرضي</span><span class="en">Ground-floor interior design</span></li>
+<li><span class="ar">دورات المياه</span><span class="en">Bathrooms</span></li>
+<li><span class="ar">الأرضيات</span><span class="en">Flooring</span></li>
+<li><span class="ar">أعمال الجبس والديكورات الداخلية</span><span class="en">Gypsum works and interior décor</span></li>
+<li><span class="ar">التصميم بالتعاون مع يونس البراك للاستشارات الهندسية</span><span class="en">Design in collaboration with Younis AlBarrak Engineering Consulting</span></li>
+</ul>
+<p class="note"><span class="ar">مناظير التصميم المعتمد للمشروع</span><span class="en">Approved design renderings</span></p>
+</div>
+<div class="photos feat">
+<img src="assets/roshn-living.jpg" alt="منظور صالة الجلوس">
+<img src="assets/roshn-seating.jpg" alt="منظور ركن الجلوس والفواصل الخشبية">
+<img src="assets/roshn-dining.jpg" alt="منظور غرفة الطعام">
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-top:0">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">التراخيص</span><span class="en">Licences</span></span>
+<h2 class="sec-title"><span class="ar">مرخصون لممارسة أنشطة المقاولات</span><span class="en">Licensed to practise contracting</span></h2>
+<div class="lic">
+<div class="card out"><h3><span class="ar">السجل التجاري</span><span class="en">Commercial Registration</span></h3>
+<div class="row"><span><span class="ar">الرقم الوطني الموحد</span><span class="en">Unified national number</span></span><span class="ltr">7033495024</span></div>
+<div class="row"><span><span class="ar">تاريخ الإصدار</span><span class="en">Issued</span></span><span class="ltr">23/03/2023</span></div>
+<div class="row"><span><span class="ar">نوع الكيان</span><span class="en">Entity</span></span><span><span class="ar">ذات مسؤولية محدودة (قابضة)</span><span class="en">Limited liability (holding)</span></span></div>
+</div>
+<div class="card out"><h3><span class="ar">رخصة نشاط تجاري</span><span class="en">Commercial Activity Licence</span></h3>
+<div class="row"><span><span class="ar">الجهة المصدرة</span><span class="en">Issued by</span></span><span><span class="ar">أمانة منطقة الرياض</span><span class="en">Riyadh Region Municipality</span></span></div>
+<div class="row"><span><span class="ar">النشاط</span><span class="en">Activity</span></span><span><span class="ar">شركة مقاولات عامة</span><span class="en">General contracting</span></span></div>
+<div class="row"><span><span class="ar">المنصة</span><span class="en">Platform</span></span><span><span class="ar">بلدي</span><span class="en">Balady</span></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="dark" id="contact">
+<div class="wrap">
+<span class="eyebrow"><span class="ar">تواصل معنا</span><span class="en">Contact us</span></span>
+<h2 class="sec-title" style="font-size:clamp(30px,4.5vw,46px)"><span class="ar">لنبدأ مشروعك بالهندسة</span><span class="en">Let’s start your project with engineering</span></h2>
+<p style="font-size:22px;font-weight:500;color:var(--sage);margin-top:12px"><span class="ar">نمارسها وما نجرّبها</span><span class="en">We practise it. We never experiment.</span></p>
+<p class="sec-lead"><span class="ar">زيارة الموقع والمراجعة الهندسية هي الخطوة الأولى في كل مشروع. تواصل معنا لترتيبها.</span><span class="en">A site visit and an engineering review are the first step on every project. Contact us to arrange yours.</span></p>
+<div class="contact">
+<div><small><span class="ar">الهاتف وواتساب</span><span class="en">Phone and WhatsApp</span></small><a class="ltr" href="tel:+966556404243">+966 55 640 4243</a></div>
+<div><small><span class="ar">واتساب مباشر</span><span class="en">Direct WhatsApp</span></small><a href="https://wa.me/966556404243" target="_blank" rel="noopener"><span class="ar">اطلب عرض سعر</span><span class="en">Request a quote</span></a></div>
+<div><small><span class="ar">العنوان</span><span class="en">Address</span></small><strong><span class="ar">حي السليمانية، الرياض</span><span class="en">Al Sulaymaniyah, Riyadh</span></strong></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span><span class="ar">© 2026 شركة مسطحات للمقاولات · سجل تجاري 7033495024</span><span class="en">© 2026 Masattahat Contracting Co. · CR 7033495024</span></span>
+<span class="ltr">www.mcco.com.sa</span>
+</div>
+</footer>
+
+<a class="wa" href="https://wa.me/966556404243" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg></a>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('lang');
+  function set(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';document.title=l==='ar'?'شركة مسطحات للمقاولات | Masattahat Contracting':'Masattahat Contracting | شركة مسطحات للمقاولات';try{localStorage.setItem('mcco-lang',l)}catch(e){}}
+  try{var s=localStorage.getItem('mcco-lang');if(s==='en'||s==='ar')set(s)}catch(e){}
+  btn.addEventListener('click',function(){set(root.lang==='ar'?'en':'ar')});
+})();
+</script>
+</body>
+</html>
